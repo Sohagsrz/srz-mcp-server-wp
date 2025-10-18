@@ -1,0 +1,204 @@
+{
+    "info": {
+        "name": "SRZ MCP Server WP",
+        "description": "Collection for testing the SRZ MCP Server WordPress plugin",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "auth": {
+        "type": "basic",
+        "basic": [
+            {
+                "key": "username",
+                "value": "admin",
+                "type": "string"
+            },
+            {
+                "key": "password",
+                "value": "YOUR_APPLICATION_PASSWORD_HERE",
+                "type": "string"
+            }
+        ]
+    },
+    "item": [
+        {
+            "name": "List Tools",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"jsonrpc\": \"2.0\",\n    \"method\": \"tools/list\",\n    \"params\": {}\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8881",
+                    "path": [
+                        "wp-json",
+                        "srz-mcp-server",
+                        "v1",
+                        "mcp"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Get Site Info",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"jsonrpc\": \"2.0\",\n    \"method\": \"tools/call\",\n    \"params\": {\n        \"name\": \"srz-mcp-server-get-site-info\",\n        \"arguments\": {}\n    }\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8881",
+                    "path": [
+                        "wp-json",
+                        "srz-mcp-server",
+                        "v1",
+                        "mcp"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "List Posts",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"jsonrpc\": \"2.0\",\n    \"method\": \"tools/call\",\n    \"params\": {\n        \"name\": \"srz-mcp-server-list-posts\",\n        \"arguments\": {\n            \"posts_per_page\": 5\n        }\n    }\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8881",
+                    "path": [
+                        "wp-json",
+                        "srz-mcp-server",
+                        "v1",
+                        "mcp"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Create Post",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"jsonrpc\": \"2.0\",\n    \"method\": \"tools/call\",\n    \"params\": {\n        \"name\": \"srz-mcp-server-create-post\",\n        \"arguments\": {\n            \"title\": \"Test Post from MCP Server\",\n            \"content\": \"This is a test post created via the MCP server.\",\n            \"status\": \"draft\",\n            \"excerpt\": \"A test post created through the MCP server.\"\n        }\n    }\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8881",
+                    "path": [
+                        "wp-json",
+                        "srz-mcp-server",
+                        "v1",
+                        "mcp"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "List Users",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"jsonrpc\": \"2.0\",\n    \"method\": \"tools/call\",\n    \"params\": {\n        \"name\": \"srz-mcp-server-list-users\",\n        \"arguments\": {\n            \"number\": 10\n        }\n    }\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8881",
+                    "path": [
+                        "wp-json",
+                        "srz-mcp-server",
+                        "v1",
+                        "mcp"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Get Plugins",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"jsonrpc\": \"2.0\",\n    \"method\": \"tools/call\",\n    \"params\": {\n        \"name\": \"srz-mcp-server-get-plugins\",\n        \"arguments\": {}\n    }\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8881",
+                    "path": [
+                        "wp-json",
+                        "srz-mcp-server",
+                        "v1",
+                        "mcp"
+                    ]
+                }
+            }
+        }
+    ]
+}

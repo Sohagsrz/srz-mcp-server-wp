@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "srz-mcp-server": {
+            "command": "npx",
+            "args": ["-y", "@automattic/mcp-wordpress-remote"],
+            "env": {
+                "WP_API_URL": "http://localhost:8881/wp-json/srz-mcp-server/v1/mcp",
+                "WP_API_USERNAME": "admin",
+                "WP_API_PASSWORD": "YOUR_APPLICATION_PASSWORD_HERE"
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "srz-mcp-server-wp",
+  "version": "1.0.0",
+  "description": "A comprehensive WordPress plugin that creates an MCP (Model Context Protocol) server using the Abilities API and MCP Adapter for AI integration. This plugin allows AI clients like ChatGPT, Claude, or VS Code to interact with your WordPress site in a safe, structured way.",
+  "main": "mcp-server.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node mcp-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.1",
+    "node-fetch": "^3.3.2"
+  }
+}
